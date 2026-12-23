@@ -12,9 +12,9 @@ The original photo disclosure is retained and non-Ranthambhore gallery content
 has been removed. The dark green and gold palette and original CAT logo remain.
 wild.css and wild.js provide the new responsive look and motion enhancements.
 
-The quote review and WhatsApp link are client-side. Existing email submissions
-use quote.php and need a PHP host with working mail() routing and the authorized
-sender configured. If deploying to a static host, WhatsApp is available but
-the original PHP email submission needs a server-side replacement.
+Quote enquiries go by WhatsApp or by a draft in the visitor's own email app,
+addressed to info@ranthamborebycat.online. No PHP host is needed. Create that
+mailbox (or a forwarder) before going live.
+
 Verify email delivery and payment/contact links after deployment.
 No live website has been modified by this package.

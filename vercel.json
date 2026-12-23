@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "redirects": [
+    { "source": "/jhalana.html", "destination": "/itineraries.html", "permanent": true },
+    { "source": "/big-cats.html", "destination": "/itineraries.html", "permanent": true }
+  ]
+}
