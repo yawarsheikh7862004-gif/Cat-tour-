@@ -115,3 +115,18 @@ main:not(.doc) section h2{font-size:clamp(35px,4vw,65px);line-height:1.07;letter
 @media(prefers-reduced-motion:reduce){.rb-track,#rb-progress{display:none}.rb-ready .rb-reveal:not(.rb-visible){opacity:1;transform:none}.rb-ready .rb-reveal{transition:none}main .hero h1 strong{animation:none}}
 aside .rb-top{border:1px solid var(--rb-gold);border-radius:50%;height:52px;width:52px;color:var(--rb-gold);background:#090d0b;padding:9px;align-items:center;justify-content:center}
 @media(max-width:760px){aside .rb-top{height:41px;width:41px}}
+
+/* Quick WhatsApp quote form in the home hero */
+main .hero .hq{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;padding:14px;width:310px;position:absolute;right:6.25%;top:28px;z-index:2;background:#0b120eee;border:1px solid #d4af5588;border-radius:8px;box-shadow:0 14px 40px #0009}
+.hq b{grid-column:1/-1;font:700 17px/1.2 A,Arial;color:#f2eee3}
+.hq>input,.hq button{grid-column:1/-1}
+.hq label{display:block;font-size:10px;margin:0;min-width:0}
+.hq input{display:block;width:100%;min-width:0;height:40px;margin:0;padding:8px 10px;font-size:16px;color-scheme:dark}
+.hq label input{margin-top:3px}
+main .hero .hq button{padding:12px;font-size:15px}
+.hero .stats{display:none}
+@media(max-width:960px){
+ main .hero .hq{position:static;width:100%;max-width:460px}
+ main .hero{gap:18px;padding-top:20px}
+ main .hero h1 strong{margin:10px 0 8px}
+}
