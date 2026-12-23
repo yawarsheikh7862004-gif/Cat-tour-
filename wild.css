@@ -116,17 +116,32 @@ main:not(.doc) section h2{font-size:clamp(35px,4vw,65px);line-height:1.07;letter
 aside .rb-top{border:1px solid var(--rb-gold);border-radius:50%;height:52px;width:52px;color:var(--rb-gold);background:#090d0b;padding:9px;align-items:center;justify-content:center}
 @media(max-width:760px){aside .rb-top{height:41px;width:41px}}
 
-/* Quick WhatsApp quote form in the home hero */
-main .hero .hq{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;padding:14px;width:310px;position:absolute;right:6.25%;top:28px;z-index:2;background:#0b120eee;border:1px solid #d4af5588;border-radius:8px;box-shadow:0 14px 40px #0009}
-.hq b{grid-column:1/-1;font:700 17px/1.2 A,Arial;color:#f2eee3}
-.hq>input,.hq button{grid-column:1/-1}
-.hq label{display:block;font-size:10px;margin:0;min-width:0}
-.hq input{display:block;width:100%;min-width:0;height:40px;margin:0;padding:8px 10px;font-size:16px;color-scheme:dark}
-.hq label input{margin-top:3px}
-main .hero .hq button{padding:12px;font-size:15px}
-.hero .stats{display:none}
-@media(max-width:960px){
- main .hero .hq{position:static;width:100%;max-width:460px}
- main .hero{gap:18px;padding-top:20px}
- main .hero h1 strong{margin:10px 0 8px}
-}
+/* Quick WhatsApp quote form, in its own section below the home hero */
+#quick-quote{padding-block:44px;background:#121a15;scroll-margin-top:90px}
+#quick-quote h2{margin:8px 0 20px;font-size:clamp(28px,3vw,44px)}
+.hq{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;max-width:640px;padding:20px;background:#0b120e;border:1px solid #d4af5588;border-radius:8px}
+.hq .full{grid-column:1/-1}
+.hq label{display:block;margin:0;min-width:0;font-size:11px}
+.hq input,.hq select{display:block;width:100%;min-width:0;height:44px;margin:5px 0 0;padding:8px 10px;font-size:16px;color-scheme:dark}
+.hq button{padding:14px}
+.hero .stats{display:flex}
+@media(max-width:1100px){.hero .stats{display:none}}
+
+/* Home safari vehicle cards */
+#safaris .grid>div{display:flex;flex-direction:column;background:linear-gradient(#16211a,#0d1410);border:1px solid #d4af5540;border-radius:14px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s}
+#safaris .grid>div:hover{transform:translateY(-6px);border-color:#d4af55;box-shadow:0 18px 44px #0009}
+#safaris .card{display:block;flex:1;min-height:0;padding:0 22px 6px;background:none;border-radius:0}
+#safaris .card:before{display:none}
+#safaris .card picture{display:block;margin:0 -22px 18px;overflow:hidden;aspect-ratio:4/3}
+#safaris .card img{position:static;width:100%;height:100%;object-fit:cover}
+#safaris .card h3{margin:14px 0 8px}
+#safaris .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#safaris .chips i{font:600 11px/1 A,Arial;font-style:normal;color:#f2d08b;border:1px solid #d4af5566;border-radius:99px;padding:7px 10px}
+#safaris .grid>div>div{margin:0!important;padding:14px 22px 22px}
+#safaris .grid button{width:100%;padding:14px}
+#safaris .ai-note{padding-inline:0;margin-top:14px;text-align:left}
+@media(max-width:900px){#safaris .grid{grid-template-columns:1fr;gap:22px}#safaris .grid>div{max-width:520px;width:100%;margin-inline:auto}}
+
+/* Ownership notice */
+.rb-owner{margin:14px 0 22px;padding:12px 16px;border:1px solid #d4af5566;border-left:3px solid #d4af55;border-radius:4px;background:#d4af5512;color:#f2d08b;font-size:14px;line-height:1.5}
+.hq .rb-owner{margin:0;font-size:12px}

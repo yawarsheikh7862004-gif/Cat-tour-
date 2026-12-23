@@ -28,11 +28,11 @@
  d.querySelectorAll('.hero img,header img').forEach(e=>{e.loading='eager';e.decoding='async'});
 })();
 
-// Quick quote form in the home hero: opens WhatsApp with the details filled in.
+// Quick quote form below the home hero: opens WhatsApp with the details filled in.
 (() => {
  const f=document.querySelector('form.hq');if(!f)return;
  const t=new Date();f.elements.Arrival.min=new Date(t-t.getTimezoneOffset()*60000).toISOString().slice(0,10);
  f.addEventListener('submit',e=>{e.preventDefault();const v=f.elements;
-  location.href='https://wa.me/918290554420?text='+encodeURIComponent('Hello Cat Tour and Travels, please quote my Ranthambhore safari.\nName: '+v.Name.value.trim()+'\nArrival: '+v.Arrival.value+'\nGuests: '+v.Guests.value);
+  location.href='https://wa.me/918290554420?text='+encodeURIComponent('Hello Cat Tour and Travels, please quote my Ranthambhore safari.\nName: '+v.Name.value.trim()+'\nArrival: '+v.Arrival.value+'\nSafaris required: '+v.Safaris.value+'\nVehicle: '+v.Vehicle.value+'\nGuests: '+v.Guests.value);
  });
 })();
