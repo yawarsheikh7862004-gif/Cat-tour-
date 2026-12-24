@@ -145,3 +145,17 @@ aside .rb-top{border:1px solid var(--rb-gold);border-radius:50%;height:52px;widt
 /* Ownership notice */
 .rb-owner{margin:14px 0 22px;padding:12px 16px;border:1px solid #d4af5566;border-left:3px solid #d4af55;border-radius:4px;background:#d4af5512;color:#f2d08b;font-size:14px;line-height:1.5}
 .hq .rb-owner{margin:0;font-size:12px}
+
+/* Step-by-step quote forms */
+.rbw [hidden]{display:none!important}
+.rbw-head{margin:0;font:700 12px/1.3 A,Arial;letter-spacing:.08em;text-transform:uppercase;color:#d4af55}
+.rbw-step{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start;min-width:0}
+.rbw-step>*{min-width:0;margin:0}
+.rbw-step>.wide,.rbw-step>.full,.rbw-step>details,.rbw-step>p,.rbw-step>div{grid-column:1/-1}
+.rbw-step input,.rbw-step select{width:100%;min-width:0;font-size:16px}
+.rbw-nav{display:flex;gap:10px}
+.rbw-nav button{flex:1;margin:0;padding:14px}
+.rbw-nav .rbw-back{flex:0 0 34%;background:none;border:1px solid #d4af55;color:#f2d08b}
+.hq label:has(select){grid-column:1/-1}
+.rbw-nav{align-items:stretch}
+form.rbw .rbw-nav button{margin:0!important;align-self:stretch}
