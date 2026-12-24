@@ -34,7 +34,7 @@
  const make=html=>{const t=d.createElement('template');t.innerHTML=html.trim();return t.content.firstChild};
  const field=(label,control)=>make('<label>'+label+control+'</label>');
  const nationality=()=>field('Nationality','<select name="Nationality" required><option value="">Select</option><option>Indian</option><option>Foreign national</option><option>Indian and foreign</option></select>');
- const mobile=()=>field('Mobile number','<input type="tel" name="Mobile" inputmode="tel" autocomplete="tel" required maxlength="18" pattern="\\+?[0-9 \\-]{8,16}" placeholder="+91 98765 43210" title="Enter 8 to 16 digits">');
+ const mobile=()=>field('Mobile number','<input type="tel" name="Mobile" inputmode="tel" autocomplete="off" required maxlength="18" pattern="\\+?[0-9 \\-]{8,16}" placeholder="+91 XXXXX XXXXX" title="Enter 8 to 16 digits">');
  const today=()=>{const t=new Date();return new Date(t-t.getTimezoneOffset()*60000).toISOString().slice(0,10)};
 
  function wizard(f,groups){
